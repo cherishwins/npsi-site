@@ -69,6 +69,11 @@ html {
   --fs-h3:        clamp(19px, 1.05rem + 0.85vw, 22px);
   --fs-prose:     clamp(16px, 0.94rem + 0.45vw, 17px);
   --fs-card-title:clamp(19px, 1.05rem + 0.85vw, 22px);
+  /* Micro type (mono labels, metadata, table heads): the desktop identity is
+     10px / 10.5px; phones get an 11px floor. The scale runs downward, so
+     min and max swap roles: 360px -> 11px, 1280px -> the desktop size. */
+  --fs-micro:      clamp(10px, 0.712rem - 0.1087vw, 11px);
+  --fs-micro-plus: clamp(10.5px, 0.700rem - 0.0543vw, 11px);
 
   /* Fluid spacing scale — keeps vertical rhythm proportional at every width */
   --space-section: clamp(40px, 5.2vw, 56px);
@@ -198,7 +203,7 @@ body {
 }
 .nav-volume {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: var(--fs-micro);
   letter-spacing: 0.18em;
   color: var(--teal);
   white-space: nowrap;
@@ -248,7 +253,7 @@ main.wide {
 
 .doc-class {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: var(--fs-micro);
   letter-spacing: 0.22em;
   color: var(--bronze);
   margin-bottom: 16px;
@@ -382,7 +387,7 @@ hr {
 }
 .wp-card-meta {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: var(--fs-micro);
   letter-spacing: 0.16em;
   color: var(--teal);
   text-transform: uppercase;
@@ -552,7 +557,7 @@ figure img, figure svg { width: 100%; height: auto; display: block; }
 figure figcaption {
   margin-top: 12px;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: var(--fs-micro);
   letter-spacing: 0.18em;
   color: var(--teal);
   text-transform: uppercase;
@@ -562,7 +567,7 @@ figure figcaption {
 /* Homepage section jump row — in-page anchors, not navigation */
 .index-jump {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: var(--fs-micro-plus);
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--teal);
@@ -584,7 +589,7 @@ figure figcaption {
 .ledger-list .ledger-item p + p { margin-top: 4px; }
 .index-files {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: var(--fs-micro-plus);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--teal);
@@ -595,7 +600,7 @@ figure figcaption {
 /* Document navigation: breadcrumb and previous/next on every document page */
 .doc-nav {
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: var(--fs-micro-plus);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--teal);
@@ -633,7 +638,7 @@ figure figcaption {
 }
 .register th {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: var(--fs-micro);
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--teal);
@@ -647,7 +652,7 @@ figure figcaption {
 .register td code { font-size: 12.5px; white-space: nowrap; }
 .register tr.never td { color: var(--ink-soft); font-style: italic; }
 .register.commentary td.num { white-space: nowrap; }
-.register .pending { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bronze); white-space: nowrap; }
+.register .pending { font-family: var(--font-mono); font-size: var(--fs-micro); letter-spacing: 0.14em; text-transform: uppercase; color: var(--bronze); white-space: nowrap; }
 .register tr.never td code { font-style: normal; }
 
 .wp-meta-block {
@@ -666,7 +671,7 @@ figure figcaption {
 }
 .wp-meta-block dt {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: var(--fs-micro);
   letter-spacing: 0.16em;
   color: var(--teal);
   text-transform: uppercase;
@@ -697,7 +702,7 @@ figure figcaption {
 .toc li::before {
   content: counter(toc-i, decimal-leading-zero);
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: var(--fs-micro);
   color: var(--bronze);
   margin-right: 10px;
   letter-spacing: 0.05em;
@@ -713,7 +718,7 @@ figure figcaption {
 .status-badge {
   display: inline-block;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: var(--fs-micro);
   letter-spacing: 0.16em;
   color: var(--bronze);
   text-transform: uppercase;
@@ -741,7 +746,7 @@ figure figcaption {
 .colophon-right {
   text-align: right;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: var(--fs-micro);
   letter-spacing: 0.18em;
   color: var(--teal);
   text-transform: uppercase;
