@@ -363,12 +363,12 @@
   <div class="subtitle">Sensing, certainty, and the law of automated airspace awareness — the state of the art, what it costs, how fast it acts, and what a Canadian operator may lawfully do with it.</div>
 </div>
 
-<aside class="standard" style="margin-bottom: 36px;">
+<aside class="standard" role="note" style="margin-bottom: 36px;">
   <h2 class="minor">Interest note.</h2>
   <p>This briefing was written on the editor&rsquo;s initiative, with no client, no commission, and no intended customer. The editor works professionally in adjacent fields — enterprise software and applied-intelligence systems — and that interest is declared at <a href="/disclosure/">/disclosure/</a>.</p>
 </aside>
 
-<aside class="standard" style="margin-bottom: 36px;">
+<aside class="standard" role="note" style="margin-bottom: 36px;">
   <h2 class="minor">Erratum, 14 October 2026 (v1.0.1).</h2>
   <p>Two corrections to the text of 11 June 2026, found in review. In §&nbsp;II the Anti-UAV410 plateau was described as the low-to-mid 60s; the figures the sentence gives (67.7 per cent in 2023, 2025 methods between 64 and 67) describe the mid-to-high 60s, and the sentence now says so. In note 6, Grounding DINO 1.5 Edge&rsquo;s 36.2 zero-shot AP was placed on COCO; the paper reports it on LVIS-minival. The series index is now dated to the release and includes Working Paper No.&nbsp;5, which it omitted. The PDF of 11 June stands as issued with these corrections attached.</p>
 </aside>
@@ -417,7 +417,7 @@
 
   <p>No single sensor can watch a sky. Each modality answers one question well and goes blind on the others, and the discipline of airspace awareness consists largely of knowing which blindness is being purchased at which price. The table below summarizes the field as deployed in 2025–2026; ranges are indicative, since vendor figures are rarely stated against a defined target and condition set, and should be read as such.<sup class="fnref"><a href="#fn-iec">[1]</a></sup></p>
 
-  <div class="table-scroll">
+  <div class="table-scroll" role="group" aria-label="Scrollable table: Sensing modalities for a defined airspace volume, 0–3,000 m" tabindex="0">
     <table class="tb-table">
       <caption>Table 1 · Sensing modalities for a defined airspace volume, 0–3,000 m</caption>
       <thead>
@@ -503,7 +503,7 @@
   <h3>Privacy is a design input, not an afterthought</h3>
   <p>Fixed cameras operated in the course of commercial activity engage PIPEDA and, in British Columbia, Alberta, and Québec, the provincial private-sector statutes. The obligations are settled: a reasonable purpose, visible signage, collection limited to what is necessary, a field of view that does not sweep neighbouring properties or public sidewalks, secured storage, scheduled retention and destruction, and a written policy.<sup class="fnref"><a href="#fn-pipeda">[13]</a></sup> Audio is the trap: recording private conversations without consent engages the Criminal Code's interception provisions, and the correct engineering answer is to disable microphones at the hardware level. A system pointed at the sky carries low privacy exposure by construction — one more argument, where targets permit, for the camera-first architecture aimed upward.</p>
 
-  <aside class="standard">
+  <aside class="standard" role="note">
     <h4>Standing caveat</h4>
     <p>This briefing is a technical and regulatory survey, not legal advice. The counter-drone and Remote ID landscape is in active rulemaking on both sides of the border; an operator deploying any response capability should verify the current state of the law and obtain counsel.</p>
   </aside>
@@ -514,7 +514,7 @@
 
   <p>Forecasts in this field fail in a characteristic way: they extrapolate the hardware curve, which is real, onto the accuracy curve, which is not. The measured baseline for the hardware curve is the Jetson Orin Nano line, which moved from 40 INT8 TOPS at US$499 in March 2023 to 67 INT8 TOPS at US$249 in December 2024 — roughly a three-to-four-fold improvement in compute per dollar in under two years — while headline TOPS figures across the industry are increasingly inflated by precision-format changes (INT8 to INT4 to FP4) rather than by efficiency gains at constant precision.<sup class="fnref"><a href="#fn-hw">[14]</a></sup> The measured baseline for the accuracy curve is the benchmark plateau documented in §&nbsp;II. Holding both honestly:</p>
 
-  <div class="table-scroll">
+  <div class="table-scroll" role="group" aria-label="Scrollable table: Conservative capability forecast" tabindex="0">
     <table class="tb-table">
       <caption>Table 2 · Conservative capability forecast — what a builder may plan on</caption>
       <thead>
@@ -551,7 +551,7 @@
 
   <p>For an operator proceeding from nothing to a deployed system, the staging below orders the spend by what each stage retires in risk. Each stage carries an explicit gate; the gate, not the calendar, authorizes the next stage.</p>
 
-  <div class="table-scroll">
+  <div class="table-scroll" role="group" aria-label="Scrollable table: Staged build" tabindex="0">
     <table class="tb-table">
       <caption>Table 3 · Staged build — gates before spend</caption>
       <thead>
@@ -612,23 +612,23 @@
   <div class="tb-series">
     <div class="tb-series-item">
       <div class="tb-series-id">WP-01</div>
-      <div><a href="/wp1/" class="plain">The Bilateral Foundation</a> — A thirty-year Canada–Korea sovereign bond. <em>(published May 2026)</em></div>
+      <div><a href="/wp1/">The Bilateral Foundation</a> — A thirty-year Canada–Korea sovereign bond. <em>(published May 2026)</em></div>
     </div>
     <div class="tb-series-item">
       <div class="tb-series-id">WP-02</div>
-      <div><a href="/wp2/" class="plain">A Canada–United States Energy and Compute Compact.</a> <em>(published May 2026)</em></div>
+      <div><a href="/wp2/">A Canada–United States Energy and Compute Compact.</a> <em>(published May 2026)</em></div>
     </div>
     <div class="tb-series-item">
       <div class="tb-series-id">WP-03</div>
-      <div><a href="/wp3/" class="plain">A Canada–Korea Pacific Defence-Industrial Corridor.</a> <em>(published May 2026)</em></div>
+      <div><a href="/wp3/">A Canada–Korea Pacific Defence-Industrial Corridor.</a> <em>(published May 2026)</em></div>
     </div>
     <div class="tb-series-item">
       <div class="tb-series-id">WP-04</div>
-      <div><a href="/wp4/" class="plain">The Addition Paradox</a> — An energy thesis for Canada. <em>(published May 2026)</em></div>
+      <div><a href="/wp4/">The Addition Paradox</a> — An energy thesis for Canada. <em>(published May 2026)</em></div>
     </div>
     <div class="tb-series-item">
       <div class="tb-series-id">WP-05</div>
-      <div><a href="/wp5/" class="plain">Sovereign Compute North</a> — An energy-for-memory swap, signed under Canadian law. <em>(published 27 May 2026)</em></div>
+      <div><a href="/wp5/">Sovereign Compute North</a> — An energy-for-memory swap, signed under Canadian law. <em>(published 27 May 2026)</em></div>
     </div>
     <div class="tb-series-item current">
       <div class="tb-series-id">TB-01</div>
@@ -636,11 +636,11 @@
     </div>
     <div class="tb-series-item">
       <div class="tb-series-id">BN-01</div>
-      <div><a href="/bn1/" class="plain">The Voter File</a> — The five-layer record and the statute that immunized it. <em>(published June 2026)</em></div>
+      <div><a href="/bn1/">The Voter File</a> — The five-layer record and the statute that immunized it. <em>(published June 2026)</em></div>
     </div>
     <div class="tb-series-item">
       <div class="tb-series-id">SB-01</div>
-      <div><a href="/sb1/" class="plain">Zero Secrets</a> — Canada's data and AI sovereignty crisis. <em>(published June 2026)</em></div>
+      <div><a href="/sb1/">Zero Secrets</a> — Canada's data and AI sovereignty crisis. <em>(published June 2026)</em></div>
     </div>
   </div>
 </section>

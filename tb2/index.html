@@ -278,12 +278,12 @@
   <div class="subtitle">What ambient signal mapping can and cannot find. A claim-by-claim technical assessment of &ldquo;passive multi-domain over-the-horizon target fusion.&rdquo;</div>
 </div>
 
-<aside class="standard" style="margin-bottom: 36px;">
+<aside class="standard" role="note" style="margin-bottom: 36px;">
   <h2 class="minor">Interest note.</h2>
   <p>This briefing assesses fusion software sold to defence customers, among it Palantir&rsquo;s Gotham and its Gaia map application and the Maven Smart System. The editor works professionally as a systems architect in enterprise software, data systems and applied-intelligence platforms, and that interest is declared at <a href="/disclosure/">/disclosure/</a>. The briefing was researched and drafted with AI assistance (Claude); the author is responsible for every claim.</p>
 </aside>
 
-<aside class="standard" style="margin-bottom: 36px;">
+<aside class="standard" role="note" style="margin-bottom: 36px;">
   <h2 class="minor">Erratum, 17 October 2026 (v1.0.1).</h2>
   <p>Corrections from the source check, applied on the day of release. A hull is at most about a sixtieth of a VLF wavelength, not a thousandth, and the Rayleigh estimate is now given as a range, 75 to 115&nbsp;dB. Seawater ends the VLF story within tens of metres rather than two, and a hull at 100&nbsp;m sits nearly 490&nbsp;dB down. Paolo and colleagues&rsquo; 21&ndash;30 per cent describes transport and energy vessel <em>activity</em>, not vessels. A preprint withdrawn by its author (SeaSpoofFinder, arXiv 2602.16257) is no longer cited. The Hensoldt quotation is restored to its source wording, and the 180-object figure is attributed to Diehl&rsquo;s IRIS-T SLM integration rather than to a 2018 German Air Force demonstration. The Feinberg memo of 9&nbsp;March 2026 directed Maven&rsquo;s transition to a programme of record; it did not complete it. Gaia is quoted from the G-Cloud 14 definition without a phrase that belongs to another application, and that document is dated May 2024. An unconfirmed 2020 report of a strike on a moving target ship now sits beside the untested-chain judgment. Attributions are corrected for the Watts quotation, the skywave patent&rsquo;s cited paper, the Asia Times magnetic-detection line, the fibre-sensing range and the IET paper&rsquo;s year. Fig.&nbsp;10 shows claim 12 on its own row, so it matches the four (d) grades on the cover. Two references to &ldquo;requested&rdquo; items, four sentences in the second person or the superlative, and one slogan-like line are restated. The sources now carry links. Both PDF editions were reissued from the corrected text; the first release is in the repository history.</p>
 </aside>
@@ -402,7 +402,7 @@
   <p class="fig-label">Fig. 01</p>
   <p class="fig-title">The ocean is a conducting mirror to VLF</p>
   <p class="fig-sub">Attenuation of a 20 kHz field with depth in seawater (4 S/m), decibels below the surface field</p>
-  <div class="tb2-fig-scroll"><svg role="img" aria-label="Bar chart: a 20 kHz field in seawater loses about 5 dB at 1 m depth, 25 dB at 5 m, 49 dB at 10 m, 98 dB at 20 m, 245 dB at 50 m and 490 dB at 100 m. Skin depth about 1.8 m; loss about 4.9 dB per metre, each way." viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" style="max-height:140px">
+  <div class="tb2-fig-scroll" role="group" aria-label="Scrollable figure" tabindex="0"><svg role="img" aria-label="Bar chart: a 20 kHz field in seawater loses about 5 dB at 1 m depth, 25 dB at 5 m, 49 dB at 10 m, 98 dB at 20 m, 245 dB at 50 m and 490 dB at 100 m. Skin depth about 1.8 m; loss about 4.9 dB per metre, each way." viewBox="0 0 640 230" xmlns="http://www.w3.org/2000/svg" style="max-height:140px">
         <line class="ax" x1="70" y1="20" x2="70" y2="190"/>
         <line class="ax" x1="70" y1="190" x2="620" y2="190"/>
         <g>
@@ -437,7 +437,7 @@
   <p><strong>Skin depth.</strong> Seawater conducts at about 4 S/m. The skin depth at 20 kHz is about 1.8 m, so the field loses about 4.9 dB per metre. A submarine at 100 m sits nearly 490 dB below the surface field, and any scattered energy suffers the same loss again coming back up. To VLF, the sea surface is a mirror.</p>
   <p><strong>Noise floor.</strong> VLF ambient noise is dominated by global lightning. The hypothesised signal sits hundreds of decibels below it, and no machine-learning integration recovers a signal that is absent at the sensor. VLF methods do locate conductive bodies, but on land, to tens of metres, with the sensor almost on top of the target.</p>
   <h3>What non-acoustic detection actually looks like</h3>
-  <div class="table-scroll">
+  <div class="table-scroll" role="group" aria-label="Scrollable table" tabindex="0">
     <table class="tb2-table">
     <thead><tr><th style="width: 23%">Method</th><th style="width: 30%">Physical basis</th><th>Realistic status</th><th style="width: 9%">Grade</th></tr></thead>
     <tbody>
@@ -474,7 +474,7 @@
   <p class="fig-label">Fig. 02</p>
   <p class="fig-title">Detection reach by method, on a log scale</p>
   <p class="fig-sub">Order-of-magnitude range at which each sensor class plausibly detects its target, from open literature and manufacturer claims</p>
-  <div class="tb2-fig-scroll"><svg role="img" aria-label="Log-scale range chart from 100 m to 10,000 km: VLF hull scatter has no signal at any range; magnetic anomaly detection reaches about 100 m to 2 km; cable acoustic sensing kilometres from the cable; Starlink and GNSS passive radar about 1 to 15 km; seabed arrays and TRAPS about 1 to 150 km; broadcast passive radar for aircraft about 10 to 300 km; skywave over-the-horizon radar about 1,000 to 3,000 km; imaging and ELINT satellites global by revisit." viewBox="0 0 664 300" xmlns="http://www.w3.org/2000/svg">
+  <div class="tb2-fig-scroll" role="group" aria-label="Scrollable figure" tabindex="0"><svg role="img" aria-label="Log-scale range chart from 100 m to 10,000 km: VLF hull scatter has no signal at any range; magnetic anomaly detection reaches about 100 m to 2 km; cable acoustic sensing kilometres from the cable; Starlink and GNSS passive radar about 1 to 15 km; seabed arrays and TRAPS about 1 to 150 km; broadcast passive radar for aircraft about 10 to 300 km; skywave over-the-horizon radar about 1,000 to 3,000 km; imaging and ELINT satellites global by revisit." viewBox="0 0 664 300" xmlns="http://www.w3.org/2000/svg">
         <g class="ax">
           <line x1="174" y1="20" x2="174" y2="258"/><line x1="264" y1="20" x2="264" y2="258"/><line x1="354" y1="20" x2="354" y2="258"/><line x1="444" y1="20" x2="444" y2="258"/><line x1="534" y1="20" x2="534" y2="258"/><line x1="624" y1="20" x2="624" y2="258"/>
         </g>
@@ -504,7 +504,7 @@
   <p class="fig-label">Fig. 03</p>
   <p class="fig-title">Where dark vessels actually come from</p>
   <p class="fig-sub">The text’s logic against the method that produces results</p>
-  <div class="tb2-fig-scroll"><svg role="img" aria-label="Two equations. As written: AIS feed minus declared ships equals nothing, because non-broadcasters are absent. As practised: independent SAR, RF and optical detections minus matched AIS tracks equals dark vessels, 72 to 76 per cent of the industrial fishing fleet." viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg">
+  <div class="tb2-fig-scroll" role="group" aria-label="Scrollable figure" tabindex="0"><svg role="img" aria-label="Two equations. As written: AIS feed minus declared ships equals nothing, because non-broadcasters are absent. As practised: independent SAR, RF and optical detections minus matched AIS tracks equals dark vessels, 72 to 76 per cent of the industrial fishing fleet." viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg">
         <g font-size="12.5">
           <text class="sub mn" x="20" y="24" font-size="10.5" letter-spacing="1">AS WRITTEN</text>
           <rect x="20" y="36" width="150" height="46" rx="4" fill="none" stroke="var(--ink-soft)"/><text class="lbl" x="95" y="56" text-anchor="middle">AIS feed</text><text class="sub" x="95" y="72" text-anchor="middle" font-size="11">declared ships only</text>
@@ -542,7 +542,7 @@
   <h2>Chapter 4 · Passive radar and signals of opportunity</h2>
   <h3>Borrowed light reaches kilometres, not oceans</h3>
   <p class="tb2-thesis">Passive coherent location correlates a broadcast transmitter’s direct signal against its echoes to get bistatic range and Doppler. It is mature for aircraft near transmitter-rich land, and small-scale for everything else.</p>
-  <div class="table-scroll">
+  <div class="table-scroll" role="group" aria-label="Scrollable table: Borrowed light reaches kilometres, not oceans" tabindex="0">
     <table class="tb2-table">
     <thead><tr><th style="width: 27%">System or study</th><th style="width: 15%">Illuminator</th><th>Reported performance</th><th style="width: 8%">Grade</th></tr></thead>
     <tbody>
@@ -579,7 +579,7 @@
   <p class="fig-label">Fig. 04</p>
   <p class="fig-title">The real anti-ship kill chain, and where it is untested</p>
   <p class="fig-sub">Open-source description of the Chinese DF-21D / DF-26 targeting sequence</p>
-  <div class="tb2-fig-scroll"><svg role="img" aria-label="Kill-chain diagram: skywave over-the-horizon radar gives a coarse cue at 1,000 to 3,000 km; Yaogan ELINT and SAR satellites refine the fix; aircraft and UAVs confirm identity and position; DF-21D (about 1,500 km) or DF-26 launch; the terminal seeker must find a moving ship. Each link can be broken; no open source documents an end-to-end test against a defended, manoeuvring carrier." viewBox="0 0 640 188" xmlns="http://www.w3.org/2000/svg">
+  <div class="tb2-fig-scroll" role="group" aria-label="Scrollable figure" tabindex="0"><svg role="img" aria-label="Kill-chain diagram: skywave over-the-horizon radar gives a coarse cue at 1,000 to 3,000 km; Yaogan ELINT and SAR satellites refine the fix; aircraft and UAVs confirm identity and position; DF-21D (about 1,500 km) or DF-26 launch; the terminal seeker must find a moving ship. Each link can be broken; no open source documents an end-to-end test against a defended, manoeuvring carrier." viewBox="0 0 640 188" xmlns="http://www.w3.org/2000/svg">
         <g font-size="12">
           <rect x="10" y="30" width="112" height="60" rx="4" fill="var(--teal)"/><text class="ontl" x="66" y="52" text-anchor="middle" font-weight="600">Skywave OTH</text><text class="ontl" x="66" y="68" text-anchor="middle" font-size="11">coarse cue</text><text class="ontl" x="66" y="82" text-anchor="middle" font-size="11">1,000–3,000 km</text>
           <path d="M122 60 L142 60" stroke="var(--ink)" stroke-width="1.5"/><path d="M138 55 L144 60 L138 65" fill="none" stroke="var(--ink)" stroke-width="1.5"/>
@@ -609,7 +609,7 @@
   <p class="fig-label">Fig. 05</p>
   <p class="fig-title">Fourteen proliferated-architecture launches in twenty-five months</p>
   <p class="fig-sub">NRO proliferated architecture missions by calendar year, May 2024 to 19 June 2026</p>
-  <div class="tb2-fig-scroll"><svg role="img" aria-label="Bar chart of NRO proliferated-architecture launches: six in 2024 from May, five in 2025, three in 2026 to 19 June, NROL-179 the fourteenth overall." viewBox="0 0 640 106" xmlns="http://www.w3.org/2000/svg">
+  <div class="tb2-fig-scroll" role="group" aria-label="Scrollable figure" tabindex="0"><svg role="img" aria-label="Bar chart of NRO proliferated-architecture launches: six in 2024 from May, five in 2025, three in 2026 to 19 June, NROL-179 the fourteenth overall." viewBox="0 0 640 106" xmlns="http://www.w3.org/2000/svg">
         <g font-size="12.5">
           <text class="lbl" x="10" y="30">2024, from May</text><rect class="base" x="150" y="18" width="240" height="16"/><text class="lbl mn" x="398" y="31">6 launches</text>
           <text class="lbl" x="10" y="64">2025</text><rect class="base" x="150" y="52" width="200" height="16"/><text class="lbl mn" x="358" y="65">5 launches</text>
@@ -633,7 +633,7 @@
   <p class="fig-label">Fig. 06</p>
   <p class="fig-title">Fusion at scale: Maven Smart System, 2024 to 2026</p>
   <p class="fig-sub">Contract ceiling in US dollars and reported active users</p>
-  <div class="tb2-fig-scroll"><svg role="img" aria-label="Bar chart: Maven Smart System contract ceiling of $480 million in May 2024, raised to $1.3 billion in May 2025 through 2029; active users of more than 20,000 in May 2025, about 50,000 in January 2026 and more than 100,000 in September 2026." viewBox="0 0 710 220" xmlns="http://www.w3.org/2000/svg">
+  <div class="tb2-fig-scroll" role="group" aria-label="Scrollable figure" tabindex="0"><svg role="img" aria-label="Bar chart: Maven Smart System contract ceiling of $480 million in May 2024, raised to $1.3 billion in May 2025 through 2029; active users of more than 20,000 in May 2025, about 50,000 in January 2026 and more than 100,000 in September 2026." viewBox="0 0 710 220" xmlns="http://www.w3.org/2000/svg">
         <g font-size="12">
           <text class="sub mn" x="20" y="22" font-size="10.5" letter-spacing="1">CONTRACT CEILING</text>
           <rect class="base" x="20" y="36" width="104" height="22"/><text class="lbl mn" x="132" y="52" font-size="12">$480M · May 2024 IDIQ, five years</text>
@@ -658,7 +658,7 @@
   <p class="fig-label">Fig. 07</p>
   <p class="fig-title">The base-rate problem, drawn to scale</p>
   <p class="fig-sub">A detector with 99% specificity scanning 5,000 ships in one ocean region, one true carrier group present</p>
-  <div class="tb2-fig-scroll"><svg role="img" aria-label="One bronze mark for the single true carrier group beside fifty teal marks for false alarms: a 99 per cent specific detector scanning 5,000 ships flags 50 ordinary merchants on every pass." viewBox="0 0 640 112" xmlns="http://www.w3.org/2000/svg">
+  <div class="tb2-fig-scroll" role="group" aria-label="Scrollable figure" tabindex="0"><svg role="img" aria-label="One bronze mark for the single true carrier group beside fifty teal marks for false alarms: a 99 per cent specific detector scanning 5,000 ships flags 50 ordinary merchants on every pass." viewBox="0 0 640 112" xmlns="http://www.w3.org/2000/svg">
         <g>
           <rect class="hl" x="10" y="18" width="10" height="26"/>
           <text class="lbl" x="30" y="36" font-size="12.5">1 true carrier group flagged</text>
@@ -688,7 +688,7 @@
   <p class="fig-label">Fig. 08</p>
   <p class="fig-title">Measured concealment in exercises and trials</p>
   <p class="fig-sub">Time a carrier force remained unlocated or survived, as recorded in official and participant accounts</p>
-  <div class="tb2-fig-scroll"><svg role="img" aria-label="Bar chart of time a carrier force stayed unlocated or survived: Haystack trials, under 2 hours before and 8 to 15 hours with emission control and dispersion; NORPAC 1982 Midway group, 4 days under strict EMCON by a participant account; UPTIDE series, about 5.5 days on average against cruise-missile submarines." viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg">
+  <div class="tb2-fig-scroll" role="group" aria-label="Scrollable figure" tabindex="0"><svg role="img" aria-label="Bar chart of time a carrier force stayed unlocated or survived: Haystack trials, under 2 hours before and 8 to 15 hours with emission control and dispersion; NORPAC 1982 Midway group, 4 days under strict EMCON by a participant account; UPTIDE series, about 5.5 days on average against cruise-missile submarines." viewBox="0 0 640 210" xmlns="http://www.w3.org/2000/svg">
         <g font-size="12.5">
           <text class="lbl" x="10" y="40">Haystack, before (1956–72 trials)</text><rect class="base" x="300" y="28" width="5" height="16"/><text class="lbl mn" x="314" y="41" font-size="11">under 2 hours</text>
           <text class="lbl" x="10" y="80">Haystack, with EMCON and dispersion</text><rect class="base" x="300" y="68" width="36" height="16"/><text class="lbl mn" x="344" y="81" font-size="11">8–15 hours</text>
@@ -724,7 +724,7 @@
   <p class="fig-label">Fig. 09</p>
   <p class="fig-title">The maturity matrix</p>
   <p class="fig-sub">The text’s three layers against the open record</p>
-  <div class="tb2-fig-scroll"><svg role="img" aria-label="Matrix of the text's three layers. Layer 1, passive RF and acoustic: mature components are seabed and towed arrays, cable sensing, radio geolocation of emitters and broadcast passive radar for aircraft; fictional components are VLF hull-scattering detection and a localised power signature. Layer 2, AIS and ADS-B: mature is radar, RF and optical detections matched against AIS and open-source tracking of cooperative aircraft; fictional is subtracting AIS to find ghosts and finding stealth aircraft by ADS-B subtraction. Layer 3, machine-learning pattern of life: mature is cooperative-traffic anomaly detection and fusion platforms at 100,000-plus users; fictional is carrier inference from satellite micro-variance and two-degree deviations." viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg">
+  <div class="tb2-fig-scroll" role="group" aria-label="Scrollable figure" tabindex="0"><svg role="img" aria-label="Matrix of the text's three layers. Layer 1, passive RF and acoustic: mature components are seabed and towed arrays, cable sensing, radio geolocation of emitters and broadcast passive radar for aircraft; fictional components are VLF hull-scattering detection and a localised power signature. Layer 2, AIS and ADS-B: mature is radar, RF and optical detections matched against AIS and open-source tracking of cooperative aircraft; fictional is subtracting AIS to find ghosts and finding stealth aircraft by ADS-B subtraction. Layer 3, machine-learning pattern of life: mature is cooperative-traffic anomaly detection and fusion platforms at 100,000-plus users; fictional is carrier inference from satellite micro-variance and two-degree deviations." viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg">
         <g font-size="12">
           <text class="sub mn" x="150" y="18" font-size="10.5" letter-spacing="1">MATURE COMPONENT</text>
           <text class="sub mn" x="400" y="18" font-size="10.5" letter-spacing="1">FICTIONAL COMPONENT</text>
@@ -774,7 +774,7 @@
   <p class="fig-label">Fig. 10</p>
   <p class="fig-title">Where the eighteen claims land</p>
   <p class="fig-sub">Count of claims by evidence grade</p>
-  <div class="tb2-fig-scroll"><svg role="img" aria-label="Bar chart of the eighteen claims by grade: five established, one demonstrated, seven speculative, five wrong including one graded (c)/(d)." viewBox="0 0 640 128" xmlns="http://www.w3.org/2000/svg">
+  <div class="tb2-fig-scroll" role="group" aria-label="Scrollable figure" tabindex="0"><svg role="img" aria-label="Bar chart of the eighteen claims by grade: five established, one demonstrated, seven speculative, five wrong including one graded (c)/(d)." viewBox="0 0 640 128" xmlns="http://www.w3.org/2000/svg">
         <g font-size="12">
           <rect class="base" x="150" y="12" width="150" height="16"/><text class="lbl" x="10" y="25">(a) established</text><text class="lbl mn" x="308" y="25">5</text>
           <rect class="base" x="150" y="36" width="30" height="16"/><text class="lbl" x="10" y="49">(b) demonstrated</text><text class="lbl mn" x="188" y="49">1</text>
