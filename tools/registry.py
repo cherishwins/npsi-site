@@ -719,15 +719,42 @@ def render_commentary_table(reg: dict) -> int:
     return 0
 
 
+def latest_card(d: dict) -> str:
+    """The home page's Latest Publication: the newest released document of any
+    line, as a card (meta line, title, subtitle, read and download links)."""
+    line = LINES[d["line"]]
+    tag = {"WP": "No.", "TB": "No.", "BN": "No.", "SB": "No.", "PL": "\u2116"}[d["line"]]
+    meta = [f"{line['singular']} {tag} {d['number']:02d}" if d["line"] == "PL"
+            else f"{line['singular']} {tag} {d['number']}"]
+    if d["version"]:
+        meta.append(d["version"])
+    meta.append(nice_date(d["released"]))
+    if not d["serial"] and d["accession"]:
+        meta += [d["accession"], "Serial pending"]
+    noun = {"WP": "Working Paper", "TB": "Briefing", "BN": "Briefing Note", "SB": "Briefing", "PL": "Issue"}[d["line"]]
+    actions = [f'      <a class="btn" href="{d["url"]}">Read the {noun}</a>']
+    if d["pdf"]:
+        actions.append(f'      <a class="btn btn-bronze" href="{d["pdf"]}">Download PDF</a>')
+    sub = f'\n    <div class="wp-card-subtitle">{esc(d["subtitle"])}</div>' if d.get("subtitle") else ""
+    return (f'<section id="latest">\n  <h2>Latest Publication</h2>\n  <article class="wp-card">\n'
+            f'    <div class="wp-card-meta">{esc("  \u00b7  ".join(meta))}</div>\n'
+            f'    <h3 class="wp-card-title"><a href="{d["url"]}">{esc(d["title"])}</a></h3>{sub}\n'
+            f'    <div class="wp-card-actions">\n' + "\n".join(actions) + '\n    </div>\n  </article>\n</section>')
+
+
 def render_home_lists(reg: dict) -> int:
-    """Refresh the two compact lists on the home page between their markers:
+    """Refresh the home page's three generated regions between their markers:
+    the Latest Publication card (the newest released document of any line;
+    empty when that is the current working paper, which has its own card),
     previous working papers (all but the current one) and all briefings."""
     p = ROOT / "index.html"
     s = p.read_text(encoding="utf-8")
     docs = reg["documents"]
     archive = [d for d in by_date(d for d in docs if d["line"] == "WP") if d["status"] != "current"]
     briefs = by_date(d for d in docs if d["line"] in ("SB", "TB", "BN"))
+    newest = by_date(d for d in docs if d["status"] in ("published", "current"))[0]
     blocks = {
+        "latest": latest_card(newest) if newest["status"] != "current" else "",
         "archive-list": '  <div class="ledger">\n' + "\n".join(compact_item(d) for d in archive) + "\n  </div>",
         "briefings-list": '  <div class="ledger">\n' + "\n".join(compact_item(d) for d in briefs) + "\n  </div>",
     }
